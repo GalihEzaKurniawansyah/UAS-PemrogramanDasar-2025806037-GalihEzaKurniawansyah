@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Book - Library Management System</title>
+    <!-- Add Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #image-preview {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1>Add New Book</h1>
+            <nav class="top-nav">
+                <a href="index.html">Home</a>
+                <a href="books.html">Book List</a>
+                <a href="members.html">Manage Members</a>
+                <a href="#" id="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container main-content">
+        <section class="form-section card">
+            <h2>Book Details</h2>
+            <form id="add-book-form" class="main-form" enctype="multipart/form-data">
+                <input type="hidden" id="book-id">
+                <div class="form-row">
+                    <div class="form-group col-md-6">
+                        <label for="title">Title:</label>
+                        <input type="text" id="title" name="title" required class="form-control">
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label for="author">Author:</label>
+                        <input type="text" id="author" name="author" required class="form-control">
+                    </div>
+                </div>
+                <div class="form-row">
+                     <div class="form-group col-md-6">
+                        <label for="category">Category:</label>
+                        <input type="text" id="category" name="category" placeholder="e.g., Fiction, History" class="form-control">
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label for="stock">Stock:</label>
+                        <input type="number" id="stock" name="stock" min="0" required class="form-control">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description" rows="3" placeholder="Short summary of the book" class="form-control"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="image">Cover Image:</label>
+                    <input type="file" id="image" name="image" accept="image/*" class="form-control">
+                    <div id="image-preview" style="margin-top: 10px;">
+                        <!-- Image preview will be shown here -->
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="book-submit-btn" class="btn btn-primary">Add Book</button>
+                    <a href="books.html" id="book-cancel-btn" class="btn btn-secondary" style="display: none;">Cancel</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Library Management System</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

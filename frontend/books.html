@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book List - Library Management System</title>
+    <!-- Add Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ratings.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1>Book List</h1>
+            <nav class="top-nav">
+                <a href="index.html">Home</a>
+                <a href="members.html">Manage Members</a>
+                <a href="#" id="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container main-content">
+        <section class="list-section card">
+            <div class="list-header">
+                <h2>All Books</h2>
+                <a href="add-book.html" class="btn btn-primary" id="add-book-btn">Add New Book</a>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" id="book-search" placeholder="Search by title or author...">
+                </div>
+                <select id="book-category-filter" class="filter-select">
+                    <option value="">All Categories</option>
+                </select>
+                <button id="book-export-btn" class="btn btn-export">Export CSV</button>
+            </div>
+
+            <div class="table-responsive">
+                <table id="book-table" class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cover</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Description</th>
+                            <th>Stock</th>
+                            <th>Rating</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="book-list">
+                        <!-- Book rows will be inserted here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination Controls -->
+            <div id="book-pagination" class="pagination-container">
+                <button id="book-prev-btn" class="pagination-btn" disabled>Previous</button>
+                <span id="book-page-info" class="page-info">Page 1 of 1</span>
+                <button id="book-next-btn" class="pagination-btn" disabled>Next</button>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Library Management System</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/ratings.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Members - Library Management System</title>
+    <!-- Add Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1>Manage Members</h1>
+            <nav class="top-nav">
+                <a href="index.html">Home</a>
+                <a href="books.html">Manage Books</a>
+                <a href="#" id="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container main-content">
+        <section class="list-section card">
+            <div class="list-header">
+                <h2>Member List</h2>
+                <a href="add-member.html" class="btn btn-primary">Add New Member</a>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" id="member-search" placeholder="Search by name, email, or phone...">
+                </div>
+                <button id="member-export-btn" class="btn btn-export">Export CSV</button>
+            </div>
+
+            <div class="table-responsive">
+                <table id="member-table" class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="member-list">
+                        <!-- Member rows will be inserted here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination Controls -->
+            <div id="member-pagination" class="pagination-container">
+                <button id="member-prev-btn" class="pagination-btn" disabled>Previous</button>
+                <span id="member-page-info" class="page-info">Page 1 of 1</span>
+                <button id="member-next-btn" class="pagination-btn" disabled>Next</button>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Library Management System</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

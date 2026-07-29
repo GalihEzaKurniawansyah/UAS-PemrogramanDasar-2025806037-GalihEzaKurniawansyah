@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrowed Books - Library Management System</title>
+    <!-- Add Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1>Borrowed Books</h1>
+            <nav class="top-nav">
+                <a href="index.html">Home</a>
+                <a href="books.html">Manage Books</a>
+                <a href="members.html">Manage Members</a>
+                <a href="#" id="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container main-content">
+        <section class="list-section card">
+            <div class="list-header">
+                <h2>Borrowing History</h2>
+                <a href="borrow.html" class="btn btn-primary">New Borrowing</a>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" id="borrowing-search" placeholder="Search by book title or member name...">
+                </div>
+                <select id="borrowing-status-filter" class="filter-select">
+                    <option value="">All Statuses</option>
+                    <option value="requested">Requested</option>
+                    <option value="borrowed">Borrowed</option>
+                    <option value="returned">Returned</option>
+                    <option value="rejected">Rejected</option>
+                </select>
+                <button id="borrowing-export-btn" class="btn btn-export">Export CSV</button>
+            </div>
+
+            <div class="table-responsive">
+                <table id="borrowing-table" class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Book Title</th>
+                            <th>Member Name</th>
+                            <th>Borrow Date</th>
+                            <th>Return Date</th>
+                            <th>Status</th>
+                            <th>Duration</th>
+                            <th>Actions</th> <!-- Ditambahkan kolom Actions -->
+                        </tr>
+                    </thead>
+                    <tbody id="borrowing-list">
+                        <!-- Borrowing rows will be inserted here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination Controls -->
+            <div id="borrowing-pagination" class="pagination-container">
+                <button id="borrowing-prev-btn" class="pagination-btn" disabled>Previous</button>
+                <span id="borrowing-page-info" class="page-info">Page 1 of 1</span>
+                <button id="borrowing-next-btn" class="pagination-btn" disabled>Next</button>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Library Management System</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
